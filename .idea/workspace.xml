@@ -4,16 +4,34 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8880e156-a3e1-4e52-a52b-3fce2c3d7514" name="Changes" comment="" />
+    <list default="true" id="08a7ae57-d078-41ca-a150-3ca74840d620" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources/data_sources_history.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/auth/controller/AuthController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/auth/dto/LoginRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/auth/dto/LoginResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/auth/dto/RegisterRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/auth/service/AuthService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/config/DataInitializer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/config/SecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/role/entity/Role.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/role/repository/RoleRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/security/jwt/JwtAuthenticationFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/security/jwt/JwtService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/security/service/CustomUserDetailsService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/user/entity/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/user/repository/UserRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/backend/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/api/backend/EcommerceBackendApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/EcommerceBackendApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/resources/application.yaml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
-  </component>
-  <component name="ExternalProjectsData">
-    <projectState path="$PROJECT_DIR$/backend">
-      <ProjectState />
-    </projectState>
   </component>
   <component name="ExternalProjectsManager">
     <system id="GRADLE">
@@ -35,37 +53,25 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory">{
-  &quot;lastFilter&quot;: {
-    &quot;state&quot;: &quot;OPEN&quot;,
-    &quot;assignee&quot;: &quot;SuryaYaswanth&quot;
-  }
-}</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/SuryaYaswanth/ecommerce-platform.git&quot;,
-    &quot;accountId&quot;: &quot;2b0cf5ae-6ed6-4a94-895e-88a835240771&quot;
-  }
-}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000000205511" />
-      <entry key="S2" value="1.0021291675897437" />
-      <entry key="S5" value="1.0881182950078425" />
-      <entry key="S10" value="1.4965823442723372" />
-      <entry key="S30" value="5.3743466135211575" />
-      <entry key="S60" value="9.51104830860724" />
-      <entry key="M2" value="12.99618464221621" />
-      <entry key="M5" value="15.77858169595582" />
-      <entry key="M10" value="16.848955484079823" />
-      <entry key="M15" value="17.2233780716997" />
-      <entry key="M30" value="17.606983392485237" />
-      <entry key="H1" value="17.80230077837841" />
-      <entry key="H2" value="17.90085082661466" />
-      <entry key="H4" value="17.950350292280394" />
-      <entry key="D1" value="17.99171459562515" />
-      <entry key="W1" value="17.99881611455346" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000000550122" />
+      <entry key="S5" value="1.0003764134391053" />
+      <entry key="S10" value="1.0742574223118575" />
+      <entry key="S30" value="3.549404053657365" />
+      <entry key="S60" value="7.181750490043531" />
+      <entry key="M2" value="10.628591768516754" />
+      <entry key="M5" value="13.56234094817351" />
+      <entry key="M10" value="14.727118011105917" />
+      <entry key="M15" value="15.138922691932157" />
+      <entry key="M30" value="15.563092804058067" />
+      <entry key="H1" value="15.77993060541154" />
+      <entry key="H2" value="15.889558357412506" />
+      <entry key="H4" value="15.944677065432693" />
+      <entry key="D1" value="15.990765296398374" />
+      <entry key="W1" value="15.99868040809851" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -87,130 +93,47 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="5.31654864648272E-21" />
-      <entry key="MS500" value="8.81304452828688E-5" />
-      <entry key="S2" value="0.09794158867820667" />
-      <entry key="S5" value="0.4602157923686267" />
-      <entry key="S10" value="1.0845310799279477" />
-      <entry key="S30" value="5.19474756041644" />
-      <entry key="S60" value="9.4115300622441" />
-      <entry key="M2" value="12.94313654885469" />
-      <entry key="M5" value="15.756407294251938" />
-      <entry key="M10" value="16.83769192413607" />
-      <entry key="M15" value="17.2158284257025" />
-      <entry key="M30" value="17.60318789751181" />
-      <entry key="H1" value="17.80039779224127" />
-      <entry key="H2" value="17.899898014919682" />
-      <entry key="H4" value="17.949873555647493" />
-      <entry key="D1" value="17.99163509348105" />
-      <entry key="W1" value="17.998804755975573" />
+      <entry key="MS100" value="0.09342807803968366" />
+      <entry key="MS500" value="0.6224371176910851" />
+      <entry key="S2" value="0.8882267958972525" />
+      <entry key="S5" value="0.9540709531898918" />
+      <entry key="S10" value="1.0507706559470733" />
+      <entry key="S30" value="3.540800815795125" />
+      <entry key="S60" value="7.17690406468917" />
+      <entry key="M2" value="10.625908749130721" />
+      <entry key="M5" value="13.561178894156047" />
+      <entry key="M10" value="14.726519302991283" />
+      <entry key="M15" value="15.138519382096016" />
+      <entry key="M30" value="15.562888999998478" />
+      <entry key="H1" value="15.779828153868896" />
+      <entry key="H2" value="15.88950699270743" />
+      <entry key="H4" value="15.944651348150565" />
+      <entry key="D1" value="15.990761005316626" />
+      <entry key="W1" value="15.998679794967394" />
     </decayedShown>
-  </component>
-  <component name="ProjectColorInfo">{
-  &quot;associatedIndex&quot;: 5,
-  &quot;fromUser&quot;: false
-}</component>
-  <component name="ProjectId" id="3NPDJNkzumTxKLkRKKqZ6ejCPoJ" />
-  <component name="ProjectViewState">
-    <option name="hideEmptyMiddlePackages" value="true" />
-    <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "Gradle.Build backend.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Gradle.C:/Users/subhi/IdeaProjects/ecommerce-platform/backend.executor": "Run",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
     "Spring Boot.EcommerceBackendApplication.executor": "Run",
     "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "reference.settingsdialog.project.gradle"
+    "node.js.selected.package.tslint": "(autodetect)"
   }
 }]]></component>
-  <component name="RecentsManager">
-    <key name="MoveFile.RECENT_KEYS">
-      <recent name="C:\Users\subhi\IdeaProjects\ecommerce-platform\backend" />
-    </key>
-  </component>
-  <component name="RunManager" selected="Spring Boot.EcommerceBackendApplication">
-    <configuration default="true" type="JetRunConfigurationType">
-      <module name="ecommerce-platform" />
+  <component name="RunManager">
+    <configuration name="Application" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="com.api.ecommerce.EcommerceBackendApplication" />
+      <option name="VM_PARAMETERS" value="-Duser.timezone=UTC " />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
-      <module name="ecommerce-platform" />
-      <option name="filePath" />
-      <method v="2" />
-    </configuration>
-    <configuration name="EcommerBackendApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
-      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
-      <module name="backend.main" />
-      <option name="SPRING_BOOT_MAIN_CLASS" value="com.api.backend.EcommerBackendApplication" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="EcommerceBackendApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
-      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
-      <module name="backend.main" />
-      <option name="SPRING_BOOT_MAIN_CLASS" value="com.api.backend.EcommerceBackendApplication" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.api.backend.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <recent_temporary>
-      <list>
-        <item itemvalue="Spring Boot.EcommerceBackendApplication" />
-      </list>
-    </recent_temporary>
-  </component>
-  <component name="SharedIndexes">
-    <attachedChunks>
-      <set>
-        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
-      </set>
-    </attachedChunks>
   </component>
   <component name="TaskManager">
-    <task active="true" id="Default" summary="Default task">
-      <changelist id="8880e156-a3e1-4e52-a52b-3fce2c3d7514" name="Changes" comment="" />
-      <created>1797139738153</created>
-      <option name="number" value="Default" />
-      <option name="presentableId" value="Default" />
-      <updated>1797139738153</updated>
-    </task>
     <servers />
-  </component>
-  <component name="TypeScriptGeneratedFilesManager">
-    <option name="version" value="3" />
-  </component>
-  <component name="Vcs.Log.Tabs.Properties">
-    <option name="TAB_STATES">
-      <map>
-        <entry key="MAIN">
-          <value>
-            <State />
-          </value>
-        </entry>
-      </map>
-    </option>
   </component>
 </project>

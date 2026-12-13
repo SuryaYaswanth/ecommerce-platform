@@ -1,3 +1,15 @@
 spring:
-  application:
-    name: backend
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ecommerce
+    username: ecommerce
+    password: ecommerce123
+
+  jpa:
+    properties:
+      hibernate.jdbc.time_zone: UTC
+    hibernate:
+      ddl-auto: update
+
+    show-sql: true
+jwt:
+  secret: 6a488c9848f9e24a2f381123c4bff051e24fb72d73a6e1aa8784ac95dac63a0a
