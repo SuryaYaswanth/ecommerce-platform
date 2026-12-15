@@ -24,7 +24,6 @@ public class CustomUserDetailsService implements UserDetailsService {
                 .authorities(
                         user.getRole()
                                 .getName()
-                                .replace("ROLE_","")
                 )
                 .build();
     }

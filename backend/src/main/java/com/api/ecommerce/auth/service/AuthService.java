@@ -3,6 +3,7 @@ package com.api.ecommerce.auth.service;
 import com.api.ecommerce.auth.dto.LoginRequest;
 import com.api.ecommerce.auth.dto.LoginResponse;
 import com.api.ecommerce.auth.dto.RegisterRequest;
+import com.api.ecommerce.common.exception.EmailAlreadyExistsException;
 import com.api.ecommerce.role.entity.Role;
 import com.api.ecommerce.role.repository.RoleRepository;
 import com.api.ecommerce.security.jwt.JwtService;
@@ -11,7 +12,9 @@ import com.api.ecommerce.user.repository.UserRepository;
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.authentication.AuthenticationManager;
+import org.springframework.security.authentication.BadCredentialsException;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
+import org.springframework.security.core.AuthenticationException;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
@@ -29,7 +32,7 @@ public class AuthService {
     public void register(RegisterRequest request) {
 
         if (userRepository.existsByEmail(request.email())) {
-            throw new RuntimeException("Email already exists");
+            throw new EmailAlreadyExistsException("Email already exists");
         }
 
         Role role = roleRepository
@@ -50,12 +53,19 @@ public class AuthService {
     }
 
     public LoginResponse login(LoginRequest request) {
-        authenticationManager.authenticate(
-                new UsernamePasswordAuthenticationToken(
-                        request.email(),
-                        request.password()
-                )
-        );
+        try {
+
+            authenticationManager.authenticate(
+                    new UsernamePasswordAuthenticationToken(
+                            request.email(),
+                            request.password()
+                    ));
+
+        } catch (AuthenticationException ex) {
+
+            throw new BadCredentialsException(
+                    "Invalid credentials");
+        }
 
         String token = jwtService.generateToken(request.email());
         return new LoginResponse(token);
