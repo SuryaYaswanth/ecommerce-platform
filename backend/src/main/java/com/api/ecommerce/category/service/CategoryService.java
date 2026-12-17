@@ -7,9 +7,10 @@ import com.api.ecommerce.category.entity.Category;
 import com.api.ecommerce.category.exception.CategoryAlreadyExistsException;
 import com.api.ecommerce.category.repository.CategoryRepository;
 import com.api.ecommerce.common.exception.ResourceNotFoundException;
-import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
 import java.util.List;
 
 @Service
@@ -83,5 +84,6 @@ public class CategoryService {
 
         categoryRepository.delete(category);
     }
+
 
 }
