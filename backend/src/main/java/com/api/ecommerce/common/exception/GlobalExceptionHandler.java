@@ -2,6 +2,8 @@ package com.api.ecommerce.common.exception;
 
 import com.api.ecommerce.category.exception.CategoryAlreadyExistsException;
 import com.api.ecommerce.dto.ApiResponse;
+import com.api.ecommerce.order.exception.InValidOrderStateException;
+import jakarta.validation.ConstraintViolationException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.authentication.BadCredentialsException;
@@ -52,6 +54,44 @@ public class GlobalExceptionHandler {
     @ExceptionHandler(CategoryAlreadyExistsException.class)
     public ResponseEntity<ApiResponse<String>> handleCategoryAlreadyExistsException(CategoryAlreadyExistsException e){
         return ResponseEntity.badRequest().body(new ApiResponse<String>(false, "Category already exists", null));
+    }
+
+    @ExceptionHandler(ConstraintViolationException.class)
+    public ResponseEntity<ApiResponse<Void>> handleConstraintViolation(
+            ConstraintViolationException ex) {
+        return ResponseEntity.badRequest().body(
+                new ApiResponse<>(
+                        false,
+                        "Invalid pagination parameters",
+                        null
+                ));
+    }
+
+    @ExceptionHandler(IllegalArgumentException.class)
+    public ResponseEntity<ApiResponse<Void>> handleIllegalArgument(
+            IllegalArgumentException ex) {
+
+        return ResponseEntity.badRequest()
+                .body(new ApiResponse<>(
+                        false,
+                        ex.getMessage(),
+                        null
+                ));
+    }
+
+    @ExceptionHandler(InValidOrderStateException.class)
+    public ResponseEntity<ApiResponse<Void>> handleInvalidOrderState(
+            InValidOrderStateException ex) {
+
+        return ResponseEntity
+                .status(HttpStatus.CONFLICT)
+                .body(
+                        new ApiResponse<>(
+                                false,
+                                ex.getMessage(),
+                                null
+                        )
+                );
     }
 
 }
