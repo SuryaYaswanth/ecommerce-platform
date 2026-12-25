@@ -4,34 +4,19 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="08a7ae57-d078-41ca-a150-3ca74840d620" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/dataSources/data_sources_history.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/auth/controller/AuthController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/auth/dto/LoginRequest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/auth/dto/LoginResponse.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/auth/dto/RegisterRequest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/auth/service/AuthService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/config/DataInitializer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/config/SecurityConfig.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/role/entity/Role.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/role/repository/RoleRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/security/jwt/JwtAuthenticationFilter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/security/jwt/JwtService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/security/service/CustomUserDetailsService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/user/entity/User.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/user/repository/UserRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+    <list default="true" id="08a7ae57-d078-41ca-a150-3ca74840d620" name="Changes" comment="checkout, order management, admin management with stock restoration on cancel, db lock">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/backend/build.gradle" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/api/backend/EcommerceBackendApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/EcommerceBackendApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/order/service/OrderService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/order/service/OrderService.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_C:/Users/subhi/IdeaProjects/ecommerce-platform" value="3NUglSgLAuKcgZmCexUV2mZ211D" />
+    </persistenceIdMap>
   </component>
   <component name="ExternalProjectsManager">
     <system id="GRADLE">
@@ -50,80 +35,150 @@
       </state>
     </system>
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Docker Compose" />
+        <option value="Enum" />
+        <option value="Interface" />
+        <option value="Record" />
+        <option value="Class" />
+        <option value="Dockerfile" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="cart" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;SuryaYaswanth&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/SuryaYaswanth/ecommerce-platform.git&quot;,
+    &quot;accountId&quot;: &quot;2b0cf5ae-6ed6-4a94-895e-88a835240771&quot;
+  }
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000000000550122" />
-      <entry key="S5" value="1.0003764134391053" />
-      <entry key="S10" value="1.0742574223118575" />
-      <entry key="S30" value="3.549404053657365" />
-      <entry key="S60" value="7.181750490043531" />
-      <entry key="M2" value="10.628591768516754" />
-      <entry key="M5" value="13.56234094817351" />
-      <entry key="M10" value="14.727118011105917" />
-      <entry key="M15" value="15.138922691932157" />
-      <entry key="M30" value="15.563092804058067" />
-      <entry key="H1" value="15.77993060541154" />
-      <entry key="H2" value="15.889558357412506" />
-      <entry key="H4" value="15.944677065432693" />
-      <entry key="D1" value="15.990765296398374" />
-      <entry key="W1" value="15.99868040809851" />
+      <entry key="MS100" value="1.5073316507862902" />
+      <entry key="MS500" value="3.2182818615424384" />
+      <entry key="S2" value="8.96777243071609" />
+      <entry key="S5" value="16.652194265719146" />
+      <entry key="S10" value="23.823502329563002" />
+      <entry key="S30" value="40.81083841794595" />
+      <entry key="S60" value="56.334188285264446" />
+      <entry key="M2" value="73.61155542125931" />
+      <entry key="M5" value="106.92423624623483" />
+      <entry key="M10" value="156.0470723522071" />
+      <entry key="M15" value="193.9457094665" />
+      <entry key="M30" value="268.3533594954565" />
+      <entry key="H1" value="363.9109916469774" />
+      <entry key="H2" value="509.6704938058012" />
+      <entry key="H4" value="720.7950865657455" />
+      <entry key="D1" value="1560.1888462246184" />
+      <entry key="W1" value="2068.184867686803" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="S2" value="1.0906543517381757E-124" />
+      <entry key="S5" value="3.149225558680999E-50" />
+      <entry key="S10" value="2.6241412773781535E-25" />
+      <entry key="S30" value="1.589595324165696E-8" />
+      <entry key="S60" value="2.8694342362005885E-4" />
+      <entry key="M2" value="0.041830520986154446" />
+      <entry key="M5" value="0.8871669386410669" />
+      <entry key="M10" value="2.8877979538911016" />
+      <entry key="M15" value="5.654441990922487" />
+      <entry key="M30" value="19.03646257668637" />
+      <entry key="H1" value="57.28286238142038" />
+      <entry key="H2" value="140.18395669783857" />
+      <entry key="H4" value="269.22047717228713" />
+      <entry key="D1" value="693.131659762723" />
+      <entry key="W1" value="913.6228992939975" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.09342807803968366" />
-      <entry key="MS500" value="0.6224371176910851" />
-      <entry key="S2" value="0.8882267958972525" />
-      <entry key="S5" value="0.9540709531898918" />
-      <entry key="S10" value="1.0507706559470733" />
-      <entry key="S30" value="3.540800815795125" />
-      <entry key="S60" value="7.17690406468917" />
-      <entry key="M2" value="10.625908749130721" />
-      <entry key="M5" value="13.561178894156047" />
-      <entry key="M10" value="14.726519302991283" />
-      <entry key="M15" value="15.138519382096016" />
-      <entry key="M30" value="15.562888999998478" />
-      <entry key="H1" value="15.779828153868896" />
-      <entry key="H2" value="15.88950699270743" />
-      <entry key="H4" value="15.944651348150565" />
-      <entry key="D1" value="15.990761005316626" />
-      <entry key="W1" value="15.998679794967394" />
+      <entry key="MS100" value="1.430045427724157" />
+      <entry key="MS500" value="3.1875265697441173" />
+      <entry key="S2" value="8.946967650820252" />
+      <entry key="S5" value="16.63685407139643" />
+      <entry key="S10" value="23.811645958867754" />
+      <entry key="S30" value="40.802460207218466" />
+      <entry key="S60" value="56.32813365241704" />
+      <entry key="M2" value="73.64769111609206" />
+      <entry key="M5" value="107.79853049189843" />
+      <entry key="M10" value="158.91672588381172" />
+      <entry key="M15" value="199.57774400536493" />
+      <entry key="M30" value="287.3539776749141" />
+      <entry key="H1" value="421.13951737489214" />
+      <entry key="H2" value="649.7856468761917" />
+      <entry key="H4" value="989.9470733346185" />
+      <entry key="D1" value="2253.289843781957" />
+      <entry key="W1" value="2981.80196124769" />
     </decayedShown>
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Gradle.C:/Users/subhi/IdeaProjects/ecommerce-platform/backend.executor": "Run",
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "Spring Boot.EcommerceBackendApplication.executor": "Run",
-    "git-widget-placeholder": "main",
-    "node.js.selected.package.tslint": "(autodetect)"
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="3NTEvV6wSOzYjOCeWk5K5EkuR6u" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="fusionEnabled" value="true" />
+        <option name="fusionTierId" value="balance" />
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="fusion" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+    <option name="version" value="1" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Application.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.C:/Users/subhi/IdeaProjects/ecommerce-platform/backend.executor&quot;: &quot;Run&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.EcommerceBackendApplication.executor&quot;: &quot;Run&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feat/orders-checkout&quot;,
+    &quot;git.auto.fetch.suggestion.counter&quot;: &quot;3&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration name="Application" type="Application" factoryName="Application">
       <option name="MAIN_CLASS_NAME" value="com.api.ecommerce.EcommerceBackendApplication" />
@@ -133,7 +188,90 @@
       </method>
     </configuration>
   </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="08a7ae57-d078-41ca-a150-3ca74840d620" name="Changes" comment="login and register/ jwt token generation for login" />
+      <created>1797262898917</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797262898917</updated>
+    </task>
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+    <option name="exactExcludedFiles">
+      <list>
+        <option value="$PROJECT_DIR$/frontend/node_modules/piscina/test/fixtures/notify-then-sleep-or.js" />
+        <option value="$PROJECT_DIR$/frontend/node_modules/piscina/test/fixtures/wait-for-notify.js" />
+      </list>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="login and register/ jwt token generation for login" />
+    <MESSAGE value="category apis, standardize the error, method security for category api based on role" />
+    <MESSAGE value="product apis, pagination, search and sorting" />
+    <MESSAGE value="cart apis with ownership validation" />
+    <MESSAGE value="checkout, order management, admin management with stock restoration on cancel, db lock" />
+    <option name="LAST_COMMIT_MESSAGE" value="checkout, order management, admin management with stock restoration on cancel, db lock" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint type="java-line">
+          <url>file://$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/security/jwt/JwtAuthenticationFilter.java</url>
+          <line>31</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint type="java-line">
+          <url>file://$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/security/jwt/JwtAuthenticationFilter.java</url>
+          <line>38</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint type="java-line">
+          <url>file://$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/security/jwt/JwtAuthenticationFilter.java</url>
+          <line>41</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+        <line-breakpoint type="java-line">
+          <url>file://$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/security/jwt/JwtAuthenticationFilter.java</url>
+          <line>50</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+        <line-breakpoint type="java-line">
+          <url>file://$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/security/jwt/JwtAuthenticationFilter.java</url>
+          <line>44</line>
+          <option name="timeStamp" value="6" />
+        </line-breakpoint>
+        <line-breakpoint type="java-line">
+          <url>file://$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/security/jwt/JwtAuthenticationFilter.java</url>
+          <line>46</line>
+          <option name="timeStamp" value="7" />
+        </line-breakpoint>
+        <line-breakpoint suspend="NONE" type="java-line">
+          <url>file://$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/dto/ApiResponse.java</url>
+          <line>3</line>
+          <placement>INTER_LINE</placement>
+          <option name="timeStamp" value="9" />
+        </line-breakpoint>
+        <line-breakpoint type="java-line">
+          <url>file://$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/address/service/AddressService.java</url>
+          <line>33</line>
+          <option name="timeStamp" value="10" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/backend/src/main/java/com/api/ecommerce/address/controller/AddressController.java</url>
+          <line>45</line>
+          <option name="timeStamp" value="11" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
